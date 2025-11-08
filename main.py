@@ -3,6 +3,7 @@ from sqlmodel import SQLModel
 from movies.controller import router as movies_router
 
 from database.core import engine
+from entities import Movies  # Importar antes de criar as tabelas
 
 # Configurando DB automaticamente :)
 
