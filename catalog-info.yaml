@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: projeto-servicos-nuvem-backend
+  annotations:
+    github.com/project-slug: RoDev-Ops/projeto-servicos-nuvem-backend
+spec:
+  type: other
+  lifecycle: unknown
+  owner: RoDev-Ops
